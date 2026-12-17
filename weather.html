@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weather</title>
+<style>
+  body { background: #0d1117; color: #e6edf3; font-family: sans-serif; text-align: center; padding: 40px; }
+  input, button { padding: 10px; font-size: 1rem; }
+  #out { margin-top: 20px; font-size: 1.3rem; }
+</style>
+</head>
+<body>
+  <h1>Weather</h1>
+  <input id="city" placeholder="City name">
+  <button id="go">Search</button>
+  <p id="out"></p>
+
+<script>
+document.getElementById("go").onclick = async function () {
+  const out = document.getElementById("out");
+  const city = document.getElementById("city").value.trim();
+  if (!city) { out.textContent = "Enter a city"; return; }
+
+  // Step 1: city ke naam se uski location (latitude/longitude) lo
+  const geo = await (await fetch("https://geocoding-api.open-meteo.com/v1/search?name=" + city)).json();
+  if (!geo.results) { out.textContent = "City not found"; return; }
+  const p = geo.results[0];
+
+  // Step 2: us location ka abhi ka mausam lo
+  const url = "https://api.open-meteo.com/v1/forecast?latitude=" + p.latitude + "&longitude=" + p.longitude + "&current_weather=true";
+  const w = await (await fetch(url)).json();
+
+  out.textContent = p.name + ": " + w.current_weather.temperature + "°C, wind " + w.current_weather.windspeed + " km/h";
+};
+</script>
+</body>
+</html>
