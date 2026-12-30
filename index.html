@@ -1,115 +1,85 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Hemant Bablani | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Brew & Bloom Cafe | Jaipur</title>
+<meta name="description" content="Fresh coffee, snacks and desserts. Order on WhatsApp.">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
-  <body class="dark">
+<body>
 
-  <header class="navbar">
-    <div class="logo">Hemant<span>.</span></div>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <button id="theme-toggle" aria-label="Toggle theme">Light</button>
-    </nav>
-  </header>
+<header>
+  <a href="#home" class="logo">Brew<span>&</span>Bloom</a>
+  <nav id="nav">
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#reviews">Reviews</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button id="burger" aria-label="Menu">☰</button>
+</header>
 
-  <section class="hero">
-    <p class="small">Hi, I'm</p>
-    <h1>Hemant Bablani</h1>
-    <p class="tagline">B.Tech AI &amp; Data Science student. Learning to build things for the web.</p>
-    <a href="#contact" class="btn">Contact me</a>
-  </section>
+<section id="home" class="hero">
+  <p class="tag">☕ Jaipur's cozy corner</p>
+  <h1>Good coffee.<br>Better <span>moments.</span></h1>
+  <p class="sub">Fresh brews, warm snacks and sweet treats. Order from your table or from home.</p>
+  <div class="btns">
+    <a class="btn" href="#menu">View Menu</a>
+    <a class="btn ghost" href="#contact">Find Us</a>
+  </div>
+</section>
 
-  <section id="about">
-    <h2>About me</h2>
-    <p>
-      I'm a first-year B.Tech student in AI &amp; Data Science. I'm learning programming
-      and web development, and I like using AI tools to build websites while understanding
-      the code behind them. Now at this time I'm working on projects.
-    </p>
-  </section>
+<section id="about" class="reveal">
+  <h2>Our Story</h2>
+  <p class="center">We started with one idea: make a place where coffee tastes great and everyone feels at home. Fresh beans, honest prices, friendly faces.</p>
+  <div class="stats">
+    <div><b>8+</b><span>Signature drinks</span></div>
+    <div><b>100%</b><span>Fresh ingredients</span></div>
+    <div><b>7 days</b><span>Open every week</span></div>
+  </div>
+</section>
 
-  <section id="skills">
-    <h2>Skills</h2>
-    <ul class="skills">
-      <li>C Programming</li>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>VS CODE</li>
-      <li>JavaScript (basics)</li>
-    </ul>
-  </section>
+<section id="menu" class="reveal">
+  <h2>Our Menu</h2>
+  <p class="center">Add items and send your order on WhatsApp in one tap.</p>
+  <div class="tabs" id="tabs"></div>
+  <div class="grid" id="grid"></div>
+</section>
 
-        // to do list wala card 
-        <div class="card">
-        <h3>To-Do List</h3>
-        <p>A simple task list built with JavaScript.</p>
-        <a href="todo.html">Open to-do list</a>
-      </div>
+<section id="reviews" class="reveal">
+  <h2>Happy Customers</h2>
+  <div class="grid reviews">
+    <div class="card"><p>"Best cold coffee in the area. The QR ordering is so easy!"</p><b>- Aarav</b></div>
+    <div class="card"><p>"Cozy place, quick service and great brownies."</p><b>- Priya</b></div>
+    <div class="card"><p>"My go-to spot to study with friends. Loved the chai."</p><b>- Rohan</b></div>
+  </div>
+</section>
 
-            <div class="card">
-        <h3>To-Do List</h3>
-        <p>Tasks save hote hain, refresh pe bhi.</p>
-        <a href="todo.html">Open</a>
-      </div>
-      <div class="card">
-        <h3>Calculator</h3>
-        <p>Simple calculator in JavaScript.</p>
-        <a href="calculator.html">Open</a>
-      </div>
-      <div class="card">
-        <h3>Weather App</h3>
-        <p>Live weather using an API.</p>
-        <a href="weather.html">Open</a>
-      </div>
-
-      //Calculator
-
-            <div class="card">
-        <h3>Calculator</h3>
-        <p>A simple calculator built with JavaScript.</p>
-        <a href="calculator.html">Open calculator</a>
-      </div>
-
-  <section id="projects">
-    <h2>Projects</h2>
-    <div class="cards">
-      <div class="card">
-        <h3>This Portfolio</h3>
-        <p>My first website, built with HTML, CSS and JavaScript.</p>
-      </div>
-      <div class="card muted">
-        <h3>Coming soon</h3>
-        <p>More projects as I learn.</p>
-      </div>
+<section id="contact" class="reveal">
+  <h2>Visit or Message Us</h2>
+  <div class="contact">
+    <div class="card">
+      <p>📍 Demo Street, Jaipur, Rajasthan</p>
+      <p>🕘 Open daily: 9:00 AM to 11:00 PM</p>
+      <p>📞 +91 XXXXX XXXXX</p>
     </div>
-  </section>
-
-  <section id="contact">
-    <h2>Contact</h2>
-    <p>Email: <a href="email@gmail.com">Email@gmail.com</a></p>
-  </section>
-
-  <footer>
-    <p>&copy; 2026 Hemant Bablani</p>
-  </footer>
-
-  <button id="top-btn" aria-label="Scroll to top">↑</button>
-
-      <form id="contact-form">
-      <input type="text" id="name" placeholder="Your name">
-      <textarea id="message" placeholder="Your message"></textarea>
-      <button type="submit">Send</button>
-      <p id="form-msg"></p>
+    <form id="form" class="card">
+      <input id="name" placeholder="Your name" required>
+      <textarea id="msg" rows="3" placeholder="Your message or table booking request" required></textarea>
+      <button class="btn" type="submit">Send on WhatsApp</button>
     </form>
+  </div>
+</section>
 
-    
-  <script src="script.js"></script>
+<footer>© 2026 Brew & Bloom Cafe. Demo website.</footer>
+
+<a id="bar" href="#">
+  <span id="count"></span><b>Order on WhatsApp →</b>
+</a>
+<a id="wa" href="#" aria-label="WhatsApp">💬</a>
+
+<script src="script.js"></script>
 </body>
 </html>
